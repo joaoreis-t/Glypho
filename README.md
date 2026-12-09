@@ -1,9 +1,6 @@
 <h1>
   <img src="assets/logo.svg" alt="Glypho" width="40" valign="middle">
   Glypho
-  <a href="README.md">
-    <img src="https://flagcdn.com/w40/us.png" alt="English" width="24">
-  </a>
   <a href="README.pt-BR.md">
     <img src="https://flagcdn.com/w40/br.png" alt="Português" width="24">
   </a>
